@@ -2,7 +2,7 @@
 
 A lightweight, ChatGPT-style chat app that runs in the browser. Messages are saved in `localStorage`, and a serverless function talks to the OpenAI API so your API key never reaches the client.
 
-**Live demo:** [chat-gpt-clon.vercel.app](https://chat-gpt-clon.vercel.app)
+> **Note:** The hosted demo is currently offline. Deploy your own copy to Vercel in a few steps — see [Deploy to Vercel](#deploy-to-vercel).
 
 ---
 
